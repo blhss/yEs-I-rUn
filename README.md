@@ -13,6 +13,7 @@ Decided to make it a four phase research.
 
 ### 2026-11-04
 
-- Defined the first research question. How does my average heart rate during a steady treadmill segment change over time at the same speed and incline?
-- Classified the first treadmill workout as an interval session. The steady-run baseline is planned as a separate measurement.
+- Made an Excel tracking sheet, completed my first treadmill run, and drafted an initial training plan.
+- Discussed baseline options. The first treadmill run was an interval session. Heart rate during a steady run at a fixed speed and incline is one option to explore.
+- The outcome and predictor variables are still undecided.
 - Started the [project log](some%20thoughts) for discussions, ideas, and implementation plans.
