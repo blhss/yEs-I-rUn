@@ -1,18 +1,7 @@
-# 项目日志
+## November 4
 
-## 2026-11-04
+Talked to chat today about how to get this project going. We talked about what I could use as a baseline and some of the stuff I’ve done to get started. I made an Excel sheet, did my first treadmill run, and sketched out a bit of a training plan.
 
-### 今天聊了什么
+Maybe in a couple of days I’ll start reading some papers and see what makes sense as the outcome variable. vo2 max, heart rate, speed? I guess part of it is figuring out which one I can actually measure again under similar conditions.
 
-- 换用 Apple Watch 后，想把跑步记录做成一个能支持自己训练的研究项目，补上以前用 Garmin 时看重的训练反馈。
-- 讨论了第一次跑步机训练能不能当作基准。这次是分组跑，跑步段的估计配速和包含组间恢复的全程平均配速是两项不同的指标。先把这次作为一条间歇训练记录，后续用条件一致的连续跑建立可比较的基准。
-- 核对了新仓库。原有 README 提出了四个阶段：查文献筛选变量、收集个人跑步数据、用 Python 做回归，以及探索 Excel 展示或自动采集。
-
-### 想法和实现计划
-
-1. **研究问题** — 先看同一台跑步机在固定速度和坡度下，稳定跑步段的平均心率是否随训练变化。查文献时记录值得考虑的变量，比如近期训练量和恢复状态。
-2. **数据采集** — 下一步写一页测量协议并做一份示例 CSV。定义稳定段的起止规则，记录训练类型、速度、坡度、心率设备、稳定段平均心率和主观用力程度（RPE）。把间歇训练和连续测试分别标记，个人健康原始数据留在本地，仓库里用模拟样例。
-3. **回归** — 有足够的可比训练记录后，先以历史平均心率为基准，再用 Python 试少量变量的线性回归。用较早的记录拟合，较晚的记录验证，并以 bpm 报告平均绝对误差。
-4. **应用** — 先考虑用 Excel 看同条件下的心率趋势，等采集字段和导入流程稳定后再探索自动化。
-
-日常讨论、想法和下一步记在这里。完成的阶段性进展追加到 README 底部。
+I still have no idea what to use as predictor variables.  I’ll see what people actually track first and go from there.
