@@ -11,6 +11,9 @@ Decided to make it a four phase research.
 
 ## Progress
 
+### 2026-12-02
+- I didnt forget about this project, im was just keep running to make data for myself.
+
 ### 2026-11-04
 
 - Made an Excel tracking sheet, completed my first treadmill run, and drafted an initial training plan.
