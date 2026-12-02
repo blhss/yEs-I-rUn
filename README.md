@@ -13,6 +13,8 @@ Decided to make it a four phase research.
 
 ### 2026-12-02
 - I didnt forget about this project, im was just keep running to make data for myself.
+- Currently only recorded 9 indoor running session in my apple watch ultra 4.
+- Aiming for 30 ish session before doing any analysis?
 
 ### 2026-11-04
 
