@@ -13,6 +13,8 @@ Decided to make it a four phase research.
 
 ### 2026-12-19
 - I just finished my last final exam.
+- Added my [cleaned Garmin data](data/garmin/). I found 224 runs after removing overlaps, including 78 I could compare at similar heart rates.
+- Tested a first pace model on 46 runs in order. Using recent pace and training time gave an average absolute error of 21.7 seconds per km. I wrote up the results in the [project log](some%20thoughts).
 
 ### 2026-12-02
 - I didnt forget about this project, im was just keep running to make data for myself.

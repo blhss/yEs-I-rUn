@@ -1,3 +1,13 @@
+## 26/12/19
+
+Turns out I already had a lot of running data sitting in Garmin. I went through 228 runs and kept 224 after checking for overlaps. Of those, 78 outdoor runs were close enough in distance, heart rate and terrain to compare.
+
+My first question was whether I could get away with just recording how long I ran and my average heart rate. I used the first 32 comparable runs to get started, then predicted the next 46 one at a time using only earlier data.
+
+Using my running minutes over the previous 7 and 28 days, I was off by 25.1 seconds per km on average. Adding my average exercise heart rate over the previous 28 days made that 26.7. Adding my median pace from the last three comparable runs to the two time variables brought it down to 21.7. The recent median on its own got 23.8, so I'm still not sure how much the extra variables help.
+
+I'm going to keep recording outdoor pace when I trust the distance. For the treadmill, I want to repeat the same speed and incline after a consistent warm-up and track my heart rate over the last five minutes. That gives me a separate baseline for winter without relying on the watch's indoor distance estimate.
+
 ## 26/11/04
 
 Talked to chat today about how to get this project going. We talked about what I could use as a baseline and some of the stuff I’ve done to get started. 
