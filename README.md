@@ -11,6 +11,9 @@ Decided to make it a four phase research.
 
 ## Progress
 
+### 2026-12-19
+- I just finished my last final exam.
+
 ### 2026-12-02
 - I didnt forget about this project, im was just keep running to make data for myself.
 - Currently only recorded 9 indoor running session in my apple watch ultra 4.
