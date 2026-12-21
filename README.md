@@ -11,6 +11,10 @@ Decided to make it a four phase research.
 
 ## Progress
 
+### 2026-12-21
+- Let Chat work on my old garmin data.
+- Creating baseline model.
+
 ### 2026-12-19
 - I just finished my last final exam.
 - Added my [cleaned Garmin data](data/garmin/). I found 224 runs after removing overlaps, including 78 I could compare at similar heart rates.
